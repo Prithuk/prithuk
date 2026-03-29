@@ -66,20 +66,6 @@
 </tr>
 </table>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prithuk&show_icons=true&theme=tokyonight" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prithuk&layout=compact&theme=tokyonight" />
-</p>
-
-
-## Contribution Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prithuk&theme=tokyonight" />
-</p>
 
 
 ## Let's Connect
