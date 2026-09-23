@@ -11,8 +11,8 @@
 <h1>Hi 👋, I'm Prithu</h1>
 <h3>Software Engineer | Distributed Systems, Java , Spring Boot, Microservices | AI Enthusiast</h3>
 
-- Graduating May 2026, MSCS
-- 4+ years of backend development experience
+- Computer Engineer from Nepal and  MSCS from USA, Lewis University
+- 5+ years of backend development experience
 - Passionate about scalable systems, microservices, and AI-powered applications
 - Actively seeking full-time Software Engineering opportunities
 - Reach me at: **prithukathet@gmail.com**
