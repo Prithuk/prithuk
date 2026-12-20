@@ -8,7 +8,7 @@
 
 <td width="60%">
 
-<h1>Hi 👋, I'm Prithu</h1>
+<h1>Hi, I'm Prithu</h1>
 <h3>Software Engineer | Distributed Systems, Java , Spring Boot, Microservices | LLM, GenAI</h3>
 
 - Computer Engineer from IOE Nepal & MSCS from USA, Lewis University
